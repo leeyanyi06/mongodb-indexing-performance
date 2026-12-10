@@ -1,0 +1,159 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "ecommerce_research.orders_100000_9d54aeb6",
+    "parsedQuery": {
+      "$and": [
+        {
+          "customer_id": {
+            "$eq": 1451
+          }
+        },
+        {
+          "order_status": {
+            "$eq": "Completed"
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "C546F7F6",
+    "planCacheShapeHash": "C546F7F6",
+    "planCacheKey": "30676B36",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "FETCH",
+      "inputStage": {
+        "stage": "IXSCAN",
+        "keyPattern": {
+          "customer_id": 1,
+          "order_status": 1,
+          "order_date": -1
+        },
+        "indexName": "research_index",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "customer_id": [],
+          "order_status": [],
+          "order_date": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "customer_id": [
+            "[1451, 1451]"
+          ],
+          "order_status": [
+            "[\"Completed\", \"Completed\"]"
+          ],
+          "order_date": [
+            "[MaxKey, MinKey]"
+          ]
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 36,
+    "executionTimeMillis": 0,
+    "totalKeysExamined": 36,
+    "totalDocsExamined": 36,
+    "executionStages": {
+      "isCached": false,
+      "stage": "FETCH",
+      "nReturned": 36,
+      "executionTimeMillisEstimate": 0,
+      "works": 37,
+      "advanced": 36,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "docsExamined": 36,
+      "alreadyHasObj": 0,
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 36,
+        "executionTimeMillisEstimate": 0,
+        "works": 37,
+        "advanced": 36,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "keyPattern": {
+          "customer_id": 1,
+          "order_status": 1,
+          "order_date": -1
+        },
+        "indexName": "research_index",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "customer_id": [],
+          "order_status": [],
+          "order_date": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "customer_id": [
+            "[1451, 1451]"
+          ],
+          "order_status": [
+            "[\"Completed\", \"Completed\"]"
+          ],
+          "order_date": [
+            "[MaxKey, MinKey]"
+          ]
+        },
+        "keysExamined": 36,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0
+      }
+    }
+  },
+  "queryShapeHash": "104648259FFD90B596AAB0C220C316F48D7971E43573F00468F7F7FA9112AB76",
+  "command": {
+    "find": "orders_100000_9d54aeb6",
+    "filter": {
+      "customer_id": 1451,
+      "order_status": "Completed"
+    },
+    "$db": "ecommerce_research"
+  },
+  "serverInfo": {
+    "host": "sussys-MacBook-Air.local",
+    "port": 27017,
+    "version": "8.0.40",
+    "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

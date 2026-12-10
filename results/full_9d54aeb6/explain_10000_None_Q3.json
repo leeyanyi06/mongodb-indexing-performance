@@ -1,0 +1,145 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "ecommerce_research.orders_10000_9d54aeb6",
+    "parsedQuery": {
+      "$and": [
+        {
+          "customer_id": {
+            "$eq": 1451
+          }
+        },
+        {
+          "order_status": {
+            "$eq": "Completed"
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "064818E7",
+    "planCacheShapeHash": "064818E7",
+    "planCacheKey": "9A431E2B",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "SORT",
+      "sortPattern": {
+        "order_date": -1
+      },
+      "memLimit": 104857600,
+      "type": "simple",
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "filter": {
+          "$and": [
+            {
+              "customer_id": {
+                "$eq": 1451
+              }
+            },
+            {
+              "order_status": {
+                "$eq": "Completed"
+              }
+            }
+          ]
+        },
+        "direction": "forward"
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 10,
+    "executionTimeMillis": 2,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 10000,
+    "executionStages": {
+      "isCached": false,
+      "stage": "SORT",
+      "nReturned": 10,
+      "executionTimeMillisEstimate": 0,
+      "works": 10012,
+      "advanced": 10,
+      "needTime": 10001,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "sortPattern": {
+        "order_date": -1
+      },
+      "memLimit": 104857600,
+      "type": "simple",
+      "totalDataSizeSorted": 1770,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledDataStorageSize": 0,
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "filter": {
+          "$and": [
+            {
+              "customer_id": {
+                "$eq": 1451
+              }
+            },
+            {
+              "order_status": {
+                "$eq": "Completed"
+              }
+            }
+          ]
+        },
+        "nReturned": 10,
+        "executionTimeMillisEstimate": 0,
+        "works": 10001,
+        "advanced": 10,
+        "needTime": 9990,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "direction": "forward",
+        "docsExamined": 10000
+      }
+    }
+  },
+  "queryShapeHash": "6F67FA197F8B98FF4356407E97213630630060985BC1CEEFBD6605794A9AD1CF",
+  "command": {
+    "find": "orders_10000_9d54aeb6",
+    "filter": {
+      "customer_id": 1451,
+      "order_status": "Completed"
+    },
+    "sort": {
+      "order_date": -1
+    },
+    "$db": "ecommerce_research"
+  },
+  "serverInfo": {
+    "host": "sussys-MacBook-Air.local",
+    "port": 27017,
+    "version": "8.0.40",
+    "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

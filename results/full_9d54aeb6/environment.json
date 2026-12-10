@@ -1,0 +1,20 @@
+{
+  "platform": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "python": "3.13.7",
+  "pymongo": "4.20.2",
+  "mongodb": "8.0.40",
+  "sizes": [
+    10000,
+    100000,
+    500000
+  ],
+  "repetitions": 30,
+  "warmups": 5,
+  "database": "ecommerce_research",
+  "collections": [
+    "orders_10000_9d54aeb6",
+    "orders_100000_9d54aeb6",
+    "orders_500000_9d54aeb6"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "ecommerce_research.orders_500000_9d54aeb6",
+    "parsedQuery": {
+      "order_status": {
+        "$eq": "Completed"
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "FB63A8B7",
+    "planCacheShapeHash": "FB63A8B7",
+    "planCacheKey": "A78F823B",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "order_status": {
+          "$eq": "Completed"
+        }
+      },
+      "direction": "forward"
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 125206,
+    "executionTimeMillis": 119,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 500000,
+    "executionStages": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "order_status": {
+          "$eq": "Completed"
+        }
+      },
+      "nReturned": 125206,
+      "executionTimeMillisEstimate": 118,
+      "works": 500001,
+      "advanced": 125206,
+      "needTime": 374794,
+      "needYield": 0,
+      "saveState": 3,
+      "restoreState": 3,
+      "isEOF": 1,
+      "direction": "forward",
+      "docsExamined": 500000
+    }
+  },
+  "queryShapeHash": "76845620CD5062A2F21329FFAE34350FB91F18A16C56B895A1275487C7EE7C6E",
+  "command": {
+    "find": "orders_500000_9d54aeb6",
+    "filter": {
+      "order_status": "Completed"
+    },
+    "$db": "ecommerce_research"
+  },
+  "serverInfo": {
+    "host": "sussys-MacBook-Air.local",
+    "port": 27017,
+    "version": "8.0.40",
+    "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}
