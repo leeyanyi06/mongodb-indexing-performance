@@ -1,6 +1,6 @@
 # MongoDB Indexing and Query Performance
 
-Practice research project: Evaluating Indexing Strategies to Improve MongoDB Query Performance in E-Commerce Systems (SEG2102).
+Research project: Evaluating Indexing Strategies to Improve MongoDB Query Performance in E-Commerce Systems (SEG2102).
 
 ## Experiment
 

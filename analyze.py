@@ -25,4 +25,7 @@ for query in sorted({k[2] for k in groups}):
         vals = [groups[s, strategy, query] for s in sizes]
         ax.errorbar([f'{s//1000}K' for s in sizes], [mean(v) for v in vals], yerr=[stdev(v) if len(v)>1 else 0 for v in vals], marker='o', label=strategy)
     ax.set(xlabel='Documents', ylabel='Client latency (ms)', title=query+' mean latency (±1 SD)')
+    if query in {"Q1", "Q2", "Q3"}:
+        ax.set_yscale("log")
+        ax.set_ylabel("Client latency (ms, log scale)")
     ax.legend(); fig.tight_layout(); fig.savefig(out / f'{query}.png', dpi=180); plt.close(fig)
