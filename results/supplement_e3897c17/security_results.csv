@@ -1,0 +1,5 @@
+test,expected_code,actual_code,passed
+read-only retrieval,0,0,True
+read-only forbidden insert,13,13,True
+invalid quantity rejected,121,121,True
+valid insert accepted,0,0,True

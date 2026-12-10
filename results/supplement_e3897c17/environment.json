@@ -1,0 +1,15 @@
+{
+  "sizes": [
+    10000,
+    100000,
+    500000
+  ],
+  "repetitions": 30,
+  "warmups": 5,
+  "platform": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "python": "3.13.7",
+  "pymongo": "4.20.2",
+  "mongodb": "8.0.40",
+  "database": "ecommerce_supplement_e3897c17",
+  "pilot": false
+}
